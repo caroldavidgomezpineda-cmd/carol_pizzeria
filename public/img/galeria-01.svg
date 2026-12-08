@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Pizza en el horno de leña">
+  <rect width="400" height="300" fill="#22150E"/>
+  <circle cx="200" cy="150" r="130" fill="#3A2417"/>
+  <circle cx="200" cy="150" r="100" fill="#5B3220"/>
+  <circle cx="200" cy="150" r="72" fill="#8C4A28"/>
+  <circle cx="200" cy="150" r="46" fill="#E86A2E" opacity="0.9"/>
+  <path d="M150 210c10-22 34-34 50-18c-8 14-26 22-50 18z" fill="#F2A93B"/>
+  <path d="M190 250c8-18 26-26 38-16c-6 12-18 18-38 16z" fill="#E4573D"/>
+  <path d="M220 180c6-14 18-20 26-12c-4 10-12 14-26 12z" fill="#F2A93B"/>
+</svg>

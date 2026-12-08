@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Pizza Diavola con chorizo picante">
+  <rect width="400" height="300" fill="#FDEBD9"/>
+  <circle cx="200" cy="150" r="112" fill="#E89B4E"/>
+  <circle cx="200" cy="150" r="88" fill="#F5B942"/>
+  <circle cx="128" cy="110" r="18" fill="#8C2F24"/>
+  <circle cx="150" cy="132" r="22" fill="#A93226"/>
+  <circle cx="292" cy="96" r="20" fill="#A93226"/>
+  <circle cx="270" cy="70" r="16" fill="#8C2F24"/>
+  <circle cx="150" cy="220" r="20" fill="#8C2F24"/>
+  <circle cx="268" cy="222" r="20" fill="#8C2F24"/>
+  <circle cx="200" cy="150" r="6" fill="#7A4A21"/>
+</svg>

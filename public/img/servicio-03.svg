@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Pizza Vegetariana con pimientos y champiñones">
+  <rect width="400" height="300" fill="#F0F7E4"/>
+  <circle cx="200" cy="150" r="112" fill="#E89B4E"/>
+  <circle cx="200" cy="150" r="88" fill="#EBD27E"/>
+  <path d="M110 110l34-16 26 12-34 16z" fill="#6B8E23"/>
+  <path d="M180 90l30-14 26 12-30 14z" fill="#7FA02C"/>
+  <path d="M120 200l36-12 30 10-36 12z" fill="#6B8E23"/>
+  <path d="M210 200l34-12 30 10-34 12z" fill="#5E7D1F"/>
+  <path d="M168 240c4-10 12-16 24-16s20 6 24 16c-6 6-14 10-24 10s-18-4-24-10z" fill="#D9C29A"/>
+  <path d="M236 252c3-8 9-12 18-12s15 4 18 12c-4 5-10 8-18 8s-14-3-18-8z" fill="#C4A878"/>
+</svg>

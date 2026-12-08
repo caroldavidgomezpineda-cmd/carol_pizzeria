@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Pizza Quattro Formaggi con cuatro quesos artesanales">
+  <rect width="400" height="300" fill="#F7EFE2"/>
+  <circle cx="200" cy="150" r="112" fill="#E89B4E"/>
+  <circle cx="200" cy="150" r="88" fill="#F8CD6B"/>
+  <rect x="120" y="100" width="46" height="46" rx="8" fill="#D9A05B"/>
+  <rect x="178" y="100" width="46" height="46" rx="8" fill="#7FB069"/>
+  <rect x="120" y="162" width="46" height="46" rx="8" fill="#E8E3D5"/>
+  <rect x="178" y="162" width="46" height="46" rx="8" fill="#B5651D"/>
+  <circle cx="200" cy="150" r="6" fill="#7A4A21"/>
+</svg>

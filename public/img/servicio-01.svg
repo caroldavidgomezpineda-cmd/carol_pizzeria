@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Pizza Margherita D.O.P. con salsa San Marzano y albahaca fresca">
+  <rect width="400" height="300" fill="#FDEBD9"/>
+  <circle cx="200" cy="150" r="112" fill="#E89B4E"/>
+  <circle cx="200" cy="150" r="88" fill="#F5B942"/>
+  <circle cx="148" cy="102" r="9" fill="#C0392B"/>
+  <circle cx="262" cy="120" r="9" fill="#C0392B"/>
+  <circle cx="222" cy="212" r="9" fill="#C0392B"/>
+  <circle cx="128" cy="196" r="8" fill="#C0392B"/>
+  <path d="M168 86c8-8 18-8 26 0c-2 6-12 6-26 0z" fill="#4E7A34"/>
+  <path d="M230 184c7-7 15-7 22 0c-1.5 4.5-11.5 4.5-22 0z" fill="#4E7A34"/>
+</svg>
